@@ -1,0 +1,42 @@
+# Visual Studio / IDE
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.user
+*.xcodeproj/
+*.xcworkspace/
+
+# Unreal Engine generated directories
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+LocalBuilds/
+Releases/
+
+# Compiled / debug artifacts
+*.pdb
+*.obj
+*.exp
+*.lib
+*.dll
+*.exe
+*.app
+*.ipa
+*.apk
+
+# Logs & crash reports
+*.log
+*.dmp
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
